@@ -18228,15 +18228,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "android.hardware.wifi.supplicant_hidl.xml",
-    owner: "tecno",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "gnss-mtk.xml",
     owner: "tecno",
     src: "proprietary/vendor/etc/vintf/manifest/gnss-mtk.xml",
@@ -19142,46 +19133,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "wpa_supplicant",
-    owner: "tecno",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/wpa_supplicant",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libcrypto-v33",
-                "libkeystore-wifi-hidl",
-                "libkeystore-engine-wifi-hidl",
-                "libnl",
-                "android.hardware.wifi.supplicant@1.0",
-                "android.hardware.wifi.supplicant@1.1",
-                "android.hardware.wifi.supplicant@1.2",
-                "android.hardware.wifi.supplicant@1.3",
-                "android.hardware.wifi.supplicant@1.4",
-                "libhidlbase",
-                "libutils",
-                "libbase",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    check_elf_files: false,
     relative_install_path: "hw",
     soc_specific: true,
 }
