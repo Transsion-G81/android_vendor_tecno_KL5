@@ -483,8 +483,6 @@ PRODUCT_PACKAGES += \
     libwo \
     libmtk_drvb \
     vendor.mediatek.hardware.audio@6.1 \
-    vendor.mediatek.hardware.bluetooth.audio@2.1.prebuilt \
-    vendor.mediatek.hardware.bluetooth.audio@2.2.prebuilt \
     vendor.mediatek.hardware.mms@1.0 \
     vendor.mediatek.hardware.mms@1.1 \
     vendor.mediatek.hardware.mms@1.2 \
@@ -946,9 +944,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.keymaster_attestation@1.1 \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
-    vendor.mediatek.hardware.mtkradioex@2.0.prebuilt \
-    vendor.mediatek.hardware.mtkradioex@3.0.prebuilt \
-    vendor.mediatek.hardware.netdagent@1.0.prebuilt \
     vendor.mediatek.hardware.power@1.1 \
     vendor.mediatek.hardware.power@2.0 \
     vendor.mediatek.hardware.pq@2.0 \
