@@ -457,6 +457,7 @@ PRODUCT_PACKAGES += \
     libfgauge_gm30 \
     libfile_op \
     libformatter \
+    libformatter_mtk \
     libhevce_sb.ca7.android \
     libion_mtk \
     libion_ulit \
@@ -774,7 +775,7 @@ PRODUCT_PACKAGES += \
     libmmagent \
     libmml \
     libmnetlink_v104 \
-    libmnl_kl5 \
+    libmnl_mtk \
     libmorpho_HDSR \
     libmpbase \
     libmsnr \
