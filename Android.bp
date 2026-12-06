@@ -15215,7 +15215,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.radio.config@1.1",
                 "android.hardware.radio.config@1.2",
                 "android.hardware.radio.config@1.3",
-                "vendor.mediatek.hardware.mtkradioex@3.0",
+                "vendor.mediatek.hardware.mtkradioex@3.0.prebuilt",
                 "libbinder",
                 "libhidlbase",
                 "libhidltransport",
@@ -17242,7 +17242,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.mtkradioex@2.0",
+    name: "vendor.mediatek.hardware.mtkradioex@2.0.prebuilt",
+    stem: "vendor.mediatek.hardware.mtkradioex@2.0",
     owner: "tecno",
     strip: {
         none: true,
@@ -17276,7 +17277,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.mtkradioex@3.0",
+    name: "vendor.mediatek.hardware.mtkradioex@3.0.prebuilt",
+    stem: "vendor.mediatek.hardware.mtkradioex@3.0",
     owner: "tecno",
     strip: {
         none: true,
