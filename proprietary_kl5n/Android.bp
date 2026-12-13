@@ -180,6 +180,7 @@ cc_prebuilt_binary {
                 "android.hardware.secure_element@1.0",
                 "android.hardware.secure_element@1.1",
                 "android.hardware.secure_element@1.2",
+                "vendor.mediatek.hardware.mtkradioex@2.0",
             ],
         },
     },
