@@ -1,0 +1,40 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_prebuilt_library_shared {
+    name: "libdts-eagle-shared",
+    owner: "tecno",
+    strip: { none: true },
+    vendor: true,
+    target: {
+        android_arm: { srcs: ["lib/libdts-eagle-shared.so"] },
+        android_arm64: { srcs: ["lib64/libdts-eagle-shared.so"] },
+    },
+    compile_multilib: "both",
+}
+
+cc_prebuilt_library_shared {
+    name: "libdtsdsec",
+    owner: "tecno",
+    strip: { none: true },
+    vendor: true,
+    target: {
+        android_arm: { srcs: ["lib/libdtsdsec.so"] },
+        android_arm64: { srcs: ["lib64/libdtsdsec.so"] },
+    },
+    compile_multilib: "both",
+}
+
+cc_prebuilt_library_shared {
+    name: "libdtsaudio",
+    owner: "tecno",
+    strip: { none: true },
+    vendor: true,
+    relative_install_path: "soundfx",
+    target: {
+        android_arm: { srcs: ["lib/soundfx/libdtsaudio.so"] },
+        android_arm64: { srcs: ["lib64/soundfx/libdtsaudio.so"] },
+    },
+    compile_multilib: "both",
+}
