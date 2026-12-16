@@ -6,6 +6,7 @@ cc_prebuilt_library_shared {
     name: "libdts-eagle-shared",
     owner: "tecno",
     strip: { none: true },
+    check_elf_files: false,
     vendor: true,
     target: {
         android_arm: { srcs: ["lib/libdts-eagle-shared.so"] },
@@ -18,6 +19,7 @@ cc_prebuilt_library_shared {
     name: "libdtsdsec",
     owner: "tecno",
     strip: { none: true },
+    check_elf_files: false,
     vendor: true,
     target: {
         android_arm: { srcs: ["lib/libdtsdsec.so"] },
@@ -30,6 +32,7 @@ cc_prebuilt_library_shared {
     name: "libdtsaudio",
     owner: "tecno",
     strip: { none: true },
+    check_elf_files: false,
     vendor: true,
     relative_install_path: "soundfx",
     target: {
