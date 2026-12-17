@@ -28,16 +28,3 @@ cc_prebuilt_library_shared {
     compile_multilib: "both",
 }
 
-cc_prebuilt_library_shared {
-    name: "libdtsaudio",
-    owner: "tecno",
-    strip: { none: true },
-    check_elf_files: false,
-    vendor: true,
-    relative_install_path: "soundfx",
-    target: {
-        android_arm: { srcs: ["lib/soundfx/libdtsaudio.so"] },
-        android_arm64: { srcs: ["lib64/soundfx/libdtsaudio.so"] },
-    },
-    compile_multilib: "both",
-}
